@@ -1,5 +1,7 @@
 # mysql2-otel-instrumentation
 
+[![npm version](https://img.shields.io/npm/v/mysql2-otel-instrumentation.svg)](https://www.npmjs.com/package/mysql2-otel-instrumentation)
+
 OpenTelemetry instrumentation for [`mysql2`](https://github.com/sidorares/node-mysql2) via Node.js diagnostic channels.
 
 This package subscribes to mysql2's built-in [`TracingChannel`](https://nodejs.org/api/diagnostics_channel.html#class-tracingchannel) events to produce OpenTelemetry spans and metrics. No monkey-patching, no require-in-the-middle, no import-in-the-middle.
