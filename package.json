@@ -73,6 +73,7 @@
   },
   "scripts": {
     "prepare": "node scripts/generate-version.mjs",
+    "prepublishOnly": "pnpm build",
     "generate:version": "node scripts/generate-version.mjs",
     "prebuild": "node scripts/generate-version.mjs",
     "build": "tsdown",
