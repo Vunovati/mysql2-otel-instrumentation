@@ -1,6 +1,6 @@
 {
   "name": "mysql2-otel-instrumentation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenTelemetry instrumentation for mysql2 via Node.js diagnostic channels — no monkey-patching, no require-in-the-middle",
   "packageManager": "pnpm@10.29.2",
   "keywords": [
