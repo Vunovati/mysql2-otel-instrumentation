@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+src/version.ts
+*.tgz
+
+# Per-user Claude Code config (tool allowlists, local paths)
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo

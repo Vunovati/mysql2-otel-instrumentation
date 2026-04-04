@@ -1,0 +1,20 @@
+{
+  "name": "mysql2-otel-example",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --import ./instrumentation.mjs app.mjs"
+  },
+  "dependencies": {
+    "mysql2-otel-instrumentation": "file:..",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/sdk-trace-base": "^2.6.0",
+    "@opentelemetry/sdk-metrics": "^2.6.0",
+    "@opentelemetry/resources": "^2.6.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.213.0",
+    "@opentelemetry/exporter-metrics-otlp-http": "^0.213.0",
+    "mysql2": "^3.20.0"
+  }
+}
