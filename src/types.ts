@@ -43,9 +43,18 @@ export interface PoolConnectAsyncEndMessage extends PoolConnectStartMessage {
 
 // --- Hook info types ---
 
+/**
+ * Information available in the {@link MySQL2InstrumentationConfig.requestHook | requestHook}
+ * when a query or execute operation starts.
+ */
 export type QueryRequestInfo = StatementStartMessage;
 
+/**
+ * Information available in the {@link MySQL2InstrumentationConfig.responseHook | responseHook}
+ * when a query or execute operation completes.
+ */
 export interface QueryResponseInfo {
+  /** The result rows or result info object returned by mysql2. */
   queryResults: unknown;
 }
 

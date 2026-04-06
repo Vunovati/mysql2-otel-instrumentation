@@ -34,6 +34,9 @@ npm install mysql2-otel-instrumentation
 
 ## Quick Start
 
+> **Note:** You'll need the OpenTelemetry SDK packages alongside this instrumentation:
+> `npm install @opentelemetry/sdk-trace-node @opentelemetry/instrumentation`
+
 ```typescript
 import { NodeTracerProvider } from "@opentelemetry/sdk-trace-node";
 import { registerInstrumentations } from "@opentelemetry/instrumentation";
