@@ -92,7 +92,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@opentelemetry/instrumentation": "^0.215.0",
+    "@opentelemetry/instrumentation": "^0.220.0",
     "@opentelemetry/semantic-conventions": "^1.40.0"
   },
   "peerDependencies": {
@@ -102,19 +102,19 @@
     "@eslint/js": "^10.0.1",
     "@kopai/otel-testing-harness": "^0.1.3",
     "@opentelemetry/api": "^1.9.1",
-    "@opentelemetry/exporter-metrics-otlp-http": "^0.215.0",
-    "@opentelemetry/exporter-trace-otlp-http": "^0.215.0",
+    "@opentelemetry/exporter-metrics-otlp-http": "^0.220.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.220.0",
     "@opentelemetry/resources": "^2.6.1",
     "@opentelemetry/sdk-metrics": "^2.6.1",
     "@opentelemetry/sdk-trace-base": "^2.6.1",
-    "@types/node": "^25.5.2",
+    "@types/node": "^26.1.1",
     "eslint": "^10.2.0",
     "mysql2": "^3.20.0",
     "prettier": "^3.8.1",
-    "testcontainers": "^11.13.0",
-    "tsdown": "^0.21.7",
+    "testcontainers": "^12.0.4",
+    "tsdown": "^0.22.5",
     "tsx": "^4.21.0",
-    "typescript": "^6.0.2",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.58.0"
   }
 }
